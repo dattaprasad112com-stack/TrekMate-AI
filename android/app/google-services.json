@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318781988425",
+    "project_id": "trekmate-ai-95cdb",
+    "storage_bucket": "trekmate-ai-95cdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318781988425:android:aaf9103f3329a300152998",
+        "android_client_info": {
+          "package_name": "com.example.trekmate_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA74M7kmgkIkw1qyt0JPhdffMheYNp66Dk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
